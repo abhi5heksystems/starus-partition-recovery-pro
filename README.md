@@ -62,3 +62,4 @@ Adopt the habit of previewing recovered files before saving anything, every sing
 Starus Partition Recovery Pro is a product of Starus, and Windows is a trademark of Microsoft Corporation. This page is an independent interview style write up and is not affiliated with or endorsed by either company.
 
 <!-- m:86eede1420 -->
+
